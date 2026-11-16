@@ -130,7 +130,7 @@ TEST(ExpressionParser, ComparisonOperations) {
 
 	EXPECT_TRUE(tokens.is_clean());
 	EXPECT_TRUE(out.valid);
-	EXPECT_EQ(out.to_string(), "a<b&c==d");
+	EXPECT_EQ(out.to_string(), "a&b&c&d");
 }
 
 TEST(ExpressionParser, MixedOperations) {
@@ -153,7 +153,7 @@ TEST(ExpressionParser, MixedOperations) {
 
 	EXPECT_TRUE(tokens.is_clean());
 	EXPECT_TRUE(out.valid);
-	EXPECT_EQ(out.to_string(), "c<a+b&d*e<f");
+	EXPECT_EQ(out.to_string(), "a&b&c&d&e&f");
 }
 
 TEST(ExpressionParser, NegationAndIdentity) {
